@@ -1,0 +1,21 @@
+/* ハイライト表示用の設定 */
+.highlight {
+  background-color: yellow;
+}
+
+/* 非表示切り替え用 */
+.hidden {
+  display: none;
+}
+
+.lightblue {
+  background-color: lightblue;
+}
+
+.lightgreen {
+  background-color: lightgreen;
+}
+
+.lightcoral {
+  background-color: lightcoral;
+}
