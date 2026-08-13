@@ -1,3 +1,7 @@
+for (let i = 1; i <= 5; i++) {
+  console.log(`ループ回数: ${i}`);
+}
+
 let bgChangeCount = 0;
 let showCount = 0;
 let addCount = 0;
